@@ -10,13 +10,15 @@ Git으로 Clone 받는 것이 일반적이지만 직접 소스코드를 다운�
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/regression/001.png)
 
-다운로드 받은 파일의 압축을 풀고 실습할 파일이 들어있는 폴더로 이동합니다.
+다운로드 받은 파일의 압축을 풉니다. 
+
+![](https://github.com/freelec/ai-math-book/blob/master/images/regression/002.png)
+
+실습할 파일이 들어있는 폴더는 다음과 같습니다.
 
 소스 폴더 | 책 목차 | 실습 내용
 -- | -- | --
 01_regression | 응용편 - 5장 인공지능에서 활용하기 Part 1 | 주택 추정하기
-
-![](https://github.com/freelec/ai-math-book/blob/master/images/regression/002.png)
 
 이 파일을 Jupyter Notebook에서 읽으면 됩니다.
 
