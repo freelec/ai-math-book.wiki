@@ -1,7 +1,6 @@
 ## Jupyter Notebook에서 소스파일 읽기
 
 앞서 다운로드 받은 소스파일을 Jupyter Notebook에서 읽습니다.
-Jupyter Notebook에서 다운로드 받은 소스코드를 찾아 선택합니다.
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/regression/001.png)
 
