@@ -1,7 +1,7 @@
 ## Jupyter Notebook에서 소스파일 읽기
 
-다운로드 받은 파일을 Jupyter Notebook에서 읽을 차례입니다.
-Jupyter Notebook이 설치된 PC의 파일을 찾아서 선택할 수 있는데 앞서 압축을 풀었던 소스파일을 선택합니다.
+앞서 다운로드 받은 소스파일을 Jupyter Notebook에서 읽습니다.
+Jupyter Notebook에서 다운로드 받은 소스코드를 찾아 선택합니다.
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/regression/001.png)
 
