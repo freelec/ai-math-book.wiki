@@ -21,6 +21,18 @@ foo@bar:~$ sudo chown -R $(whoami) /usr/local/Homebrew
 
 # 실습 소스코드 받기
 
+git을 설치한다.
+
+실습할 소스코드를 git clone으로 받는다.
+
+```console
+foo@bar:~$ git clone https://github.com/freelec/ai-math-book.git
+```
+
+혹은 다음 페이지에서 직접 다운로드를 받아도 된다.
+
+* https://github.com/freelec/ai-math-book
+
 # python 환경 구성
 
 # jupyter notebook 실행
