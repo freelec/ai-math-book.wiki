@@ -15,7 +15,7 @@ fatal: cannot copy '/Library/Developer/CommandLineTools/usr/share/git-core/templ
 쓰기 권한이 없는 경우이므로 다음과 같이 소유권을 부여한다.
 
 ```
-foo@bar:~$ sudo chown -R $(whoami) /usr/local/var/homebrew
+foo@bar:~$ sudo chown -R $(whoami) /usr/local/Homebrew
 ```
 
 
