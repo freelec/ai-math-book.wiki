@@ -29,9 +29,11 @@ git을 설치한다.
 foo@bar:~$ git clone https://github.com/freelec/ai-math-book.git
 ```
 
-혹은 다음 페이지에서 직접 다운로드를 받아도 된다.
+혹은 다음 페이지의 오른쪽 초록색 버튼으로 직접 다운로드를 받아도 된다.
 
 * https://github.com/freelec/ai-math-book
+
+![](https://github.com/freelec/ai-math-book/blob/master/images/source/001.png)
 
 # python 환경 구성
 
