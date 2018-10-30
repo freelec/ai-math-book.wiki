@@ -29,7 +29,7 @@ git을 설치한다.
 foo@bar:~$ git clone https://github.com/freelec/ai-math-book.git
 ```
 
-혹은 다음 페이지의 오른쪽 초록색 버튼으로 직접 다운로드를 받아도 된다.
+혹은 git을 사용하는 대신 다음 페이지의 오른쪽 초록색 버튼으로 직접 다운로드를 받고 압축을 풀어도 된다.
 
 * https://github.com/freelec/ai-math-book
 
