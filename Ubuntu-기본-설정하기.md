@@ -4,4 +4,20 @@
 
 # 업데이트하기
 
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/002.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/003.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/004.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/005.png)
+
+
+
+
 # 컴파일러 설치하기
+
+
+
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/010.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/011.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/012.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/013.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/014.png)
