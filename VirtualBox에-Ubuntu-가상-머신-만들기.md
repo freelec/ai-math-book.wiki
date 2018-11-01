@@ -1,3 +1,6 @@
+# VirtualBox 설치하기
+
+# Ubuntu 가상 머신 만들기
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-installation/001.png)
 ![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-installation/002.png)
