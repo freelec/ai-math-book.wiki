@@ -19,6 +19,10 @@
 
 * 참고 자료: [notebook](https://pypi.org/project/notebook/)
 
+## pandas
+
+* 참고 자료: [pandas](https://pypi.org/project/pandas/)
+
 ## gensim
 
 * 참고 자료: [gensim](https://pypi.org/project/gensim/)
