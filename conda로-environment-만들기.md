@@ -16,7 +16,7 @@
 
 ## gensim
 
-## skitlearn
+## scikitlearn
 
 ## tensorflow
 
