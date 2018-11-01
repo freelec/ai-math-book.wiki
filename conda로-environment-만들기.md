@@ -15,6 +15,10 @@
 
 * 참고 자료: [jupyter](https://pypi.org/project/jupyter/)
 
+## notebook
+
+* 참고 자료: [notebook](https://pypi.org/project/notebook/)
+
 ## gensim
 
 * 참고 자료: [gensim](https://pypi.org/project/gensim/)
