@@ -6,15 +6,18 @@
 
 * 참고 자료: [Activating an environment](https://conda.io/docs/user-guide/tasks/manage-environments.html#activating-an-environment)
 
-# pip 사용하기
-
-* 참고 자료: [Using pip in an environment](https://conda.io/docs/user-guide/tasks/manage-environments.html#using-pip-in-an-environment)
-
 ## mecab-python
 
 * 참고 자료: [mecab-python3](https://pypi.org/project/mecab-python3/)
+* 참고 자료: [Using pip in an environment](https://conda.io/docs/user-guide/tasks/manage-environments.html#using-pip-in-an-environment)
+
+## jupyter
+
+* 참고 자료: [jupyter](https://pypi.org/project/jupyter/)
 
 ## gensim
+
+* 참고 자료: [gensim](https://pypi.org/project/gensim/)
 
 ## scikitlearn
 
