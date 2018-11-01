@@ -6,9 +6,6 @@
 
 * 참고 자료: [Activating an environment](https://conda.io/docs/user-guide/tasks/manage-environments.html#activating-an-environment)
 
-## mecab-python
-
-* 참고 자료: [mecab-python3](https://pypi.org/project/mecab-python3/)
 * 참고 자료: [Using pip in an environment](https://conda.io/docs/user-guide/tasks/manage-environments.html#using-pip-in-an-environment)
 
 ## jupyter
@@ -30,6 +27,11 @@
 ## sklearn
 
 * 참고 자료: [sklearn](https://pypi.org/project/sklearn/)
+
+## mecab-python
+
+* 참고 자료: [mecab-python3](https://pypi.org/project/mecab-python3/)
+
 
 ## gensim
 
