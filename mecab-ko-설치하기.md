@@ -1,4 +1,4 @@
-참고 자료: [mecab-ko-dic 소개](https://bitbucket.org/eunjeon/mecab-ko-dic)
+참고 자료: [은전한닢 프로젝트](http://eunjeon.blogspot.com/)
 
 # mecab-ko 다운로드 받기
 
