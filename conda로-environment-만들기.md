@@ -27,6 +27,10 @@
 
 * 참고 자료: [matplotlib](https://pypi.org/project/matplotlib/)
 
+## sklearn
+
+* 참고 자료: [sklearn](https://pypi.org/project/sklearn/)
+
 ## gensim
 
 * 참고 자료: [gensim](https://pypi.org/project/gensim/)
