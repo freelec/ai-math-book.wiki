@@ -27,6 +27,10 @@
 
 * 참고 자료: [gensim](https://pypi.org/project/gensim/)
 
+## keras
+
+* 참고 자료: [keras](https://pypi.org/project/Keras/)
+
 ## scikitlearn
 
 ## tensorflow
