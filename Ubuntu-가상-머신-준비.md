@@ -1,1 +1,11 @@
-#
+
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-installation/001.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-installation/001.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-installation/001.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-installation/001.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-installation/001.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-installation/001.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-installation/001.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-installation/001.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-installation/001.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-installation/001.png)
