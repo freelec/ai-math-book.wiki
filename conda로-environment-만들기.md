@@ -9,3 +9,14 @@
 # pip 사용하기
 
 * 참고 자료: [Using pip in an environment](https://conda.io/docs/user-guide/tasks/manage-environments.html#using-pip-in-an-environment)
+
+## mecab-python
+
+* 참고 자료: [mecab-python3](https://pypi.org/project/mecab-python3/)
+
+## gensim
+
+## skitlearn
+
+## tensorflow
+
