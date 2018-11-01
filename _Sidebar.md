@@ -5,7 +5,7 @@
   * [Ubuntu 기본 설정하기](https://github.com/freelec/ai-math-book/wiki/Ubuntu-%EA%B8%B0%EB%B3%B8-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
   * [mecab-ko 설치하기](https://github.com/freelec/ai-math-book/wiki/mecab-ko-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)
   * [Ubuntu에 Anaconda 설치하기](https://github.com/freelec/ai-math-book/wiki/Ubuntu%EC%97%90-Anaconda-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)
-
+  * [conda로 environment 만들기](https://github.com/freelec/ai-math-book/wiki/conda%EB%A1%9C-environment-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 * [실습 환경 구성하기 1](https://github.com/freelec/ai-math-book/wiki/%EC%8B%A4%EC%8A%B5-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0-1)
 * [실습 환경 구성하기 2](https://github.com/freelec/ai-math-book/wiki/%EC%8B%A4%EC%8A%B5-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0-2)
 * [소스코드 다운로드 받기](https://github.com/freelec/ai-math-book/wiki/%EC%86%8C%EC%8A%A4%EC%BD%94%EB%93%9C-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-%EB%B0%9B%EA%B8%B0)
