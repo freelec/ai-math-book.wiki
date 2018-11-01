@@ -14,7 +14,7 @@
 
 # 컴파일러 설치하기
 
-* [InstallingCompilers](https://help.ubuntu.com/community/InstallingCompilers)
+* 참고 자료: [InstallingCompilers](https://help.ubuntu.com/community/InstallingCompilers)
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/010.png)
 ![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/011.png)
