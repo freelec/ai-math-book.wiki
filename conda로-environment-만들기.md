@@ -41,7 +41,7 @@
 
 * 참고 자료: [keras](https://pypi.org/project/Keras/)
 
-## scikitlearn
-
 ## tensorflow
+
+* 참고 자료: [tensorflow](https://pypi.org/project/tensorflow/)
 
