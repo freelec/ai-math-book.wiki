@@ -1,6 +1,6 @@
 * [응용편 소스코드 소개](https://github.com/freelec/ai-math-book/wiki/%EC%9D%91%EC%9A%A9%ED%8E%B8-%EC%86%8C%EC%8A%A4%EC%BD%94%EB%93%9C-%EC%86%8C%EA%B0%9C)
 * [실습 환경 구성하기 (Ubuntu)](https://github.com/freelec/ai-math-book/wiki/%EC%8B%A4%EC%8A%B5-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0-(Ubuntu))
-  * [Ubuntu 가상 머신 준비](https://github.com/freelec/ai-math-book/wiki/Ubuntu-%EA%B0%80%EC%83%81-%EB%A8%B8%EC%8B%A0-%EC%A4%80%EB%B9%84)
+  * [VirtualBox에 Ubuntu 가상 머신 만들기](https://github.com/freelec/ai-math-book/wiki/VirtualBox%EC%97%90-Ubuntu-%EA%B0%80%EC%83%81-%EB%A8%B8%EC%8B%A0-%EB%A7%8C%EB%93%A4%EA%B8%B0)
   * [Ubuntu에 Anaconda 설치하기](https://github.com/freelec/ai-math-book/wiki/Ubuntu%EC%97%90-Anaconda-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)
 * [실습 환경 구성하기 1](https://github.com/freelec/ai-math-book/wiki/%EC%8B%A4%EC%8A%B5-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0-1)
 * [실습 환경 구성하기 2](https://github.com/freelec/ai-math-book/wiki/%EC%8B%A4%EC%8A%B5-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0-2)
