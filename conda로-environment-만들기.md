@@ -1,0 +1,11 @@
+# environment 만들기
+
+* 참고 자료: [Creating an environment with commands](https://conda.io/docs/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands)
+
+# environment 활성화하기
+
+* 참고 자료: [Activating an environment](https://conda.io/docs/user-guide/tasks/manage-environments.html#activating-an-environment)
+
+# pip 사용하기
+
+* 참고 자료: [Using pip in an environment](https://conda.io/docs/user-guide/tasks/manage-environments.html#using-pip-in-an-environment)
