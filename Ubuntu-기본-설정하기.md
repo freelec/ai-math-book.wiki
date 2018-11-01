@@ -26,4 +26,10 @@
 
 * 참고 자료: [installing autotools, autoconf](https://askubuntu.com/questions/430706/installing-autotools-autoconf/638558)
 
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/014.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/015.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/016.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/017.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/018.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/019.png)
 
