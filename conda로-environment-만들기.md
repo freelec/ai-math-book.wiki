@@ -23,6 +23,10 @@
 
 * 참고 자료: [pandas](https://pypi.org/project/pandas/)
 
+## matplotlib
+
+* 참고 자료: [matplotlib](https://pypi.org/project/matplotlib/)
+
 ## gensim
 
 * 참고 자료: [gensim](https://pypi.org/project/gensim/)
