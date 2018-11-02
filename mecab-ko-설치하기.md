@@ -14,9 +14,9 @@ mecab 설치 방법 안내를 확인하고 다운로드 페이지로 이동합�
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/003.png)
 
-![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/004.png)
-
 최신 버전을 다운로드 받습니다.
+
+![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/004.png)
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/005.png)
 
@@ -27,15 +27,36 @@ mecab 설치 방법 안내를 확인하고 다운로드 페이지로 이동합�
 
 # mecab-ko 설치하기 
 
+다운로드 받은 압축 파일을 풀어줍니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/007.png)
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/008.png)
+
+압축된 폴더로 이동합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/009.png)
+
+configure를 실행합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/010.png)
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/011.png)
+
+make를 실행합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/012.png)
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/013.png)
+
+make check를 실행합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/014.png)
+
+sudo make install을 실행합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/015.png)
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/016.png)
 
 # mecab-ko-dic 다운로드 받기
