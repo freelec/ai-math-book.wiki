@@ -54,6 +54,8 @@ pip를 업그레이드 해줍니다.
 
 * 참고 자료: [jupyter](https://pypi.org/project/jupyter/)
 
+jupyter를 설치합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/030.png)
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/031.png)
 
@@ -61,6 +63,8 @@ pip를 업그레이드 해줍니다.
 ## notebook 설치하기
 
 * 참고 자료: [notebook](https://pypi.org/project/notebook/)
+
+notebook를 설치합니다.
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/040.png)
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/041.png)
@@ -70,6 +74,8 @@ pip를 업그레이드 해줍니다.
 
 * 참고 자료: [pandas](https://pypi.org/project/pandas/)
 
+pandas를 설치합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/050.png)
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/051.png)
 
@@ -77,12 +83,16 @@ pip를 업그레이드 해줍니다.
 
 * 참고 자료: [matplotlib](https://pypi.org/project/matplotlib/)
 
+matplotlib를 설치합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/060.png)
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/061.png)
 
 ## sklearn 설치하기
 
 * 참고 자료: [sklearn](https://pypi.org/project/sklearn/)
+
+sklearn를 설치합니다.
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/070.png)
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/071.png)
@@ -92,6 +102,8 @@ pip를 업그레이드 해줍니다.
 
 * 참고 자료: [gensim](https://pypi.org/project/gensim/)
 
+gensim를 설치합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/080.png)
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/081.png)
 
@@ -99,12 +111,16 @@ pip를 업그레이드 해줍니다.
 
 * 참고 자료: [keras](https://pypi.org/project/Keras/)
 
+keras를 설치합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/090.png)
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/091.png)
 
 ## tensorflow 설치하기
 
 * 참고 자료: [tensorflow](https://pypi.org/project/tensorflow/)
+
+tensorflow를 설치합니다.
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/100.png)
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/101.png)
