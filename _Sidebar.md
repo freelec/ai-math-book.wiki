@@ -7,8 +7,8 @@
   * [Ubuntu에 Anaconda 설치하기](https://github.com/freelec/ai-math-book/wiki/Ubuntu%EC%97%90-Anaconda-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)
   * [conda로 environment 만들기](https://github.com/freelec/ai-math-book/wiki/conda%EB%A1%9C-environment-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 * [응용편 소스코드 확인하기](https://github.com/freelec/ai-math-book/wiki/%EC%9D%91%EC%9A%A9%ED%8E%B8-%EC%86%8C%EC%8A%A4%EC%BD%94%EB%93%9C-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0)
-* [실습 Part 1](https://github.com/freelec/ai-math-book/wiki/5%EC%9E%A5-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%97%90%EC%84%9C-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0-Part-1)
-* [실습 Part 2](https://github.com/freelec/ai-math-book/wiki/5%EC%9E%A5-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%97%90%EC%84%9C-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0-Part-2)
-* [실습 Part 3](https://github.com/freelec/ai-math-book/wiki/5%EC%9E%A5-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%97%90%EC%84%9C-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0-Part-3)
+  * [실습 Part 1](https://github.com/freelec/ai-math-book/wiki/5%EC%9E%A5-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%97%90%EC%84%9C-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0-Part-1)
+  * [실습 Part 2](https://github.com/freelec/ai-math-book/wiki/5%EC%9E%A5-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%97%90%EC%84%9C-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0-Part-2)
+  * [실습 Part 3](https://github.com/freelec/ai-math-book/wiki/5%EC%9E%A5-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%97%90%EC%84%9C-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0-Part-3)
 * [도서 정보](https://github.com/freelec/ai-math-book/wiki/%EB%8F%84%EC%84%9C-%EC%A0%95%EB%B3%B4)
 
