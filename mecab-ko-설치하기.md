@@ -1,12 +1,28 @@
-참고 자료: [은전한닢 프로젝트](http://eunjeon.blogspot.com/)
-
 # mecab-ko 다운로드 받기
 
+실습 내용에는 형태소를 분석하는 부분이 있는데 이때 mecab-ko를 사용합니다.
+
+* 참고 자료: [은전한닢 프로젝트](http://eunjeon.blogspot.com/)
+
+'은전한닢 프로젝트' 페이지의 우측에 있는 'mecab-ko' 링크를 클릭하여 mecab-ko 프로젝트 페이지로 이동합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/001.png)
+
+mecab 설치 방법 안내를 확인하고 다운로드 페이지로 이동합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/002.png)
+
+최신 버전을 다운로드 받습니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/003.png)
+
+기본 저장 경로는 사용자 계정 폴더 아래의 '다운로드' 폴더입니다.
+영문으로 설치한 경우에는 폴더 이름이 영문으로 표시됩니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/004.png)
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/005.png)
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-installation/006.png)
 
 # mecab-ko 설치하기 
