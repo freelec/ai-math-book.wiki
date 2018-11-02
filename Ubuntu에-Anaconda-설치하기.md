@@ -4,10 +4,22 @@
 
 # Anaconda 스크립트 다운로드 받기
 
+Ubuntu 안에 내장된 FireFox 브라우저를 실행한다. 'anaconda'를 검색하여 공식 페이지로 이동합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/anaconda-installation/001.png)
+
+우측 상단의 'Downloads' 버튼을 클릭하거나 스크롤을 내려 리눅스용 설치 파일 링크를 찾습니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/anaconda-installation/002.png)
+
+실습 소스코드는 Python 3.x 버전을 기준으로 만들어져 있습니다. 자신의 PC의 비트 수에 맞는 설치 파일을 다운로드 받습니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/anaconda-installation/003.png)
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/anaconda-installation/004.png)
+
+기본 저장 경로는 사용자 계정 폴더 아래의 '다운로드' 폴더입니다. 영문으로 설치한 경우에는 폴더 이름이 영문으로 표시됩니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/anaconda-installation/005.png)
 
 # Anaconda 스크립트 실행하기
