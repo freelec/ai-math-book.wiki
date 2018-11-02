@@ -5,6 +5,10 @@ VirtualBox는 사용중인 운영체제 위에 독립된 운영체제를 실행�
 
 ## VirtualBox 설치 파일 다운로드 받기
 
+VirtualBox는 다음 경로에서 다운로드 받을 수 있습니다.
+
+* 다운로드 URL: [Download VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/virtualbox-installation/001.png)
 ![](https://github.com/freelec/ai-math-book/blob/master/images/virtualbox-installation/002.png)
 ![](https://github.com/freelec/ai-math-book/blob/master/images/virtualbox-installation/003.png)
