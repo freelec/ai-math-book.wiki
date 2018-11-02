@@ -49,14 +49,29 @@ Ubuntu 안에 내장된 FireFox 브라우저를 실행한다. 'anaconda'를 검�
 동의하면 yes를 입력합니다.
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/anaconda-installation/013.png)
+
+코드 편집기로 VSCode를 설치할 지 물어봅니다.
+설치를 원하면 yes를, 필요없다면 no를 입력합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/anaconda-installation/014.png)
-![](https://github.com/freelec/ai-math-book/blob/master/images/anaconda-installation/015.png)
-![](https://github.com/freelec/ai-math-book/blob/master/images/anaconda-installation/016.png)
-![](https://github.com/freelec/ai-math-book/blob/master/images/anaconda-installation/017.png)
+
+.bashrc 파일에 변경된 내용을 반영합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/anaconda-installation/018.png)
+
+설치된 conda 정보를 확인합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/anaconda-installation/019.png)
+
+conda를 업데이트합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/anaconda-installation/020.png)
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/anaconda-installation/021.png)
+
+anaconda를 업데이트합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/anaconda-installation/022.png)
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/anaconda-installation/023.png)
 
