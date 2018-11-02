@@ -35,6 +35,7 @@ Windows hosts용 설치 파일을 다운로드 받습니다.
 ![](https://github.com/freelec/ai-math-book/blob/master/images/virtualbox-installation/009.png)
 
 VirtualBox 설치가 완료되었습니다.
-다음은 이 VirtualBox에 Ubuntu 가상 환경을 만들어야 합니다.
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/virtualbox-installation/010.png)
+
+다음은 이 VirtualBox에 Ubuntu 가상 환경을 만들어야 합니다.
