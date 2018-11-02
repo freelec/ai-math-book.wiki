@@ -61,19 +61,43 @@ sudo make install을 실행합니다.
 
 # mecab-ko-dic 다운로드 받기
 
+'은전한닢 프로젝트' 페이지의 우측에 있는 'mecab-ko-dic 한국어 형태소 분석기' 링크를 클릭하여 mecab-ko-dic 프로젝트 페이지로 이동합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/001.png)
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/002.png)
+
+mecab 설치 방법 안내를 확인하고 다운로드 페이지로 이동합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/003.png)
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/004.png)
+
+최신 버전을 다운로드 받습니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/005.png)
+
+기본 저장 경로는 사용자 계정 폴더 아래의 '다운로드' 폴더입니다. 영문으로 설치한 경우에는 폴더 이름이 영문으로 표시됩니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/006.png)
 
 # mecab-ko-dic 설치하기
 
+다운로드 받은 압축 파일을 풀어줍니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/010.png)
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/011.png)
+
+압축된 폴더로 이동합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/012.png)
+
+configure를 실행합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/013.png)
+
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/014.png)
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/015.png)
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/016.png)
