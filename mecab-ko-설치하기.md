@@ -97,13 +97,23 @@ configure를 실행합니다.
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/013.png)
 
-
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/014.png)
+
+make를 실행합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/015.png)
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/016.png)
+
+sudo make install을 실행합니다.
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/017.png)
+
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/018.png)
 
 # mecab-ko 사용하기
+
+mecab-ko와 mecab-ko-dic이 설치 완료되었다면 정상적으로 동작하는지 확인합니다.
+mecab를 실행하고 한글을 포함한 문장을 입력하면 형태소가 분석된 결과를 확인할 수 있습니다.
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-test/001.png)
