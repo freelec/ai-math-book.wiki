@@ -1,6 +1,13 @@
-# VirtualBox 설치하기
-
 # Ubuntu 가상 머신 만들기
+
+VirtualBox에서 실행할 Ubuntu 가상 머신을 만듭니다.
+가상 머신을 만들 때는 가상 하드웨어를 구성한 후, 그 안에 설치할 운영체제 설치 이미지를 받아 가상의 
+
+## Ubuntu 이미지 파일 다운로드 받기
+
+Ubuntu는 다음 경로에서 다운로드 받을 수 있습니다.
+
+* 다운로드 URL: [Download Ubuntu Desktop](https://www.ubuntu.com/download/desktop)
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-installation/001.png)
 ![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-installation/002.png)
