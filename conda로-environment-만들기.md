@@ -26,12 +26,11 @@ conda 명령으로 Python 3.6을 사용하는 환경을 만듭니다.
 * 참고 자료: [Using pip in an environment](https://conda.io/docs/user-guide/tasks/manage-environments.html#using-pip-in-an-environment)
 
 앞서 만든 환경을 활성화합니다.
-
+환경이 활성화되면 프롬프트 앞에 환경 이름이 표시됩니다.
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/010.png)
 
-환경이 활성화되면 프롬프트 앞에 환경 이름이 표시됩니다.
 
-![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/011.png)
+
 
 ## mecab-python 설치하기
 
