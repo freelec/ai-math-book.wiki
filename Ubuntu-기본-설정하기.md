@@ -60,7 +60,9 @@ mecab-ko-dic을 설치할 때 autotools, autoconf가 필요합니다.
 
 # git 설치하기
 
-git을 설치합니다.
+실습할 소스코드는 GitHub에 관리되고 있습니다. 
+zip 파일 형태로 다운로드 받을 수 있고 git으로 clone 받을 수도 있습니다.
+git을 사용하는 것을 선호하는 분들은 다음과 같이 git을 설치합니다.
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/020.png)
 
