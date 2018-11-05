@@ -30,7 +30,7 @@
 실행하고 싶은 셀을 선택한 다음 메뉴 하단에 있는 툴 바에서 'Run'을 누르면 선택된 셀의 내용을 실행한 후, 그 결과가 셀 하단에 표시됩니다.
 실행되는 환경에 따라 처리되는 시간이 오래 걸릴 수도 있습니다.
 
-![](https://github.com/freelec/ai-math-book/blob/master/images/jupyter-notebook/part1/006.png)
+![](https://github.com/freelec/ai-math-book/blob/master/images/jupyter-notebook/part2/006.png)
 
 'In'이라고 표시된 부분이 소스 코드가 입력되는 셀이고 'Out'이라고 표시된 부분이 실행 결과입니다.
 '[]'로 표시된 부분은 실행한 순서가 표시됩니다.
