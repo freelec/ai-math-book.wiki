@@ -40,7 +40,7 @@ conda 명령으로 Python 3.6을 사용하는 환경을 만듭니다.
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/020.png)
 
-
+![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/021.png)
 
 
 ## jupyter 설치하기
