@@ -29,7 +29,7 @@ conda 명령으로 Python 3.6을 사용하는 환경을 만듭니다.
 환경이 활성화되면 프롬프트 앞에 환경 이름이 표시됩니다.
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/010.png)
 
-
+![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/011.png)
 
 
 ## mecab-python 설치하기
@@ -41,12 +41,6 @@ conda 명령으로 Python 3.6을 사용하는 환경을 만듭니다.
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/020.png)
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/021.png)
-
-pip를 업그레이드하라는 메시지가 보입니다.
-pip를 업그레이드 해줍니다.
-
-![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/022.png)
-![](https://github.com/freelec/ai-math-book/blob/master/images/conda-environment/023.png)
 
 
 ## jupyter 설치하기
