@@ -100,6 +100,9 @@ configure를 실행합니다.
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/014.png)
 
 make를 실행합니다.
+make를 실행하는 과정에서 오류가 발생하면 다음 내용중 오류 발생 시 대처방법을 참고합니다.
+* [mecab-ko-dic](https://bitbucket.org/eunjeon/mecab-ko-dic)
+
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/mecab-ko-dic-installation/015.png)
 
