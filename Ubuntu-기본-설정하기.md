@@ -58,3 +58,17 @@ mecab-ko-dic을 설치할 때 autotools, autoconf가 필요합니다.
 
 ![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/019.png)
 
+# git 설치하기
+
+git을 설치합니다.
+
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/020.png)
+
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/021.png)
+
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/022.png)
+
+git을 사용할 사용자의 이메일 계정과 이름을 설정합니다.
+
+![](https://github.com/freelec/ai-math-book/blob/master/images/ubuntu-configuration/023.png)
+
