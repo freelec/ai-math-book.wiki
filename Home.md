@@ -1,6 +1,8 @@
 
 '인공지능을 위한 수학' 응용편 실습을 위한 안내합니다.
 
+<img src="https://github.com/freelec/ai-math-book/blob/master/images/cover/cover.jpg" width="50%">
+
 ## 실습 목표
 
 * 기본편에서 다룬 수학적 개념을 응용편에서 어떻게 인공지능에 활용되는지를 체험해봅니다.
